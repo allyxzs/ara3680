@@ -1,0 +1,33 @@
+{
+ "n": 3680,
+ "name": "Hiking & Backpacking Route Planner",
+ "function": "plans a route over backpacking days from your own distance and pace: moving time, stops and overall pace (no external map or navigation)",
+ "palette": "#d97706",
+ "layout": "rail",
+ "port": 36800,
+ "defaults": [
+  22.0,
+  3.6,
+  3.0,
+  10.0
+ ],
+ "result": [
+  6.61,
+  6.11,
+  0.5,
+  18.03
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Moving speed (km/h)",
+  "Stops",
+  "Minutes per stop"
+ ],
+ "outputs": [
+  "Total time (hours)",
+  "Moving time (hours)",
+  "Stop time (hours)",
+  "Overall pace (min/km)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 14 H58 V62 L96 78 V100 H34Z\" fill=\"#d97706\"/><path d=\"M28 100 H102\" stroke=\"#d97706\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
